@@ -115,9 +115,9 @@ export const PORTFOLIO_DATA = {
       email: "mailto:dinnipatiprasad@gmail.com",
       whatsapp: "https://api.whatsapp.com/send?phone=917285931308&text=Hi%20Sindhu%20Prasad,%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20connect.",
       gmail: "https://mail.google.com/mail/?view=cm&fs=1&to=dinnipatiprasad@gmail.com",
-      resumeUrl: "https://drive.google.com/file/d/1P2AlY6eajbvU0NjiPK8NaWy1xT-V1G5F/view?usp=drive_link",
-      resumeDownloadUrl: "https://drive.google.com/uc?export=download&id=1P2AlY6eajbvU0NjiPK8NaWy1xT-V1G5F",
-      resumePreviewUrl: "https://drive.google.com/file/d/1P2AlY6eajbvU0NjiPK8NaWy1xT-V1G5F/preview",
+      resumeUrl: "https://drive.google.com/file/d/1B0Sj4lq5xBukG3pyKXc5mE4_Wn1yYTWk/view?usp=sharing",
+      resumeDownloadUrl: "https://drive.google.com/uc?export=download&id=1B0Sj4lq5xBukG3pyKXc5mE4_Wn1yYTWk",
+      resumePreviewUrl: "https://drive.google.com/file/d/1B0Sj4lq5xBukG3pyKXc5mE4_Wn1yYTWk/preview",
     },
     quickStats: [
       { label: "Academic Standout", value: "8.89 CGPA", detail: "SIMATS Engineering" },
