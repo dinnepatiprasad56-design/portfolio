@@ -30,7 +30,7 @@ export const AboutSection: React.FC = () => {
     },
     {
       icon: Award,
-      title: "CGPA 8.93",
+      title: "CGPA 8.89",
       subtitle: "Top Tier Academic Record",
       description: "Consistent Excellence & Core CS Mastery",
       badge: "Distinction",
@@ -147,7 +147,7 @@ export const AboutSection: React.FC = () => {
                       B.E CSE 2027
                     </span>
                     <span className="px-2.5 py-1 rounded-full text-[10px] font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
-                      CGPA 8.93
+                      CGPA 8.89
                     </span>
                     <span className="px-2.5 py-1 rounded-full text-[10px] font-semibold bg-cyan-500/10 text-cyan-400 border border-cyan-500/20">
                       Chennai, India

@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     url: "https://github.com/prasad1271",
     title: "DINNEPATI SINDHU PRASAD | Software Engineer & Cloud Engineer",
     description:
-      "Cloud Engineering, Android Applications, and Scalable Software Solutions. CGPA 8.93 B.E CSE Student.",
+      "Cloud Engineering, Android Applications, and Scalable Software Solutions. CGPA 8.89 B.E CSE Student.",
     siteName: "Dinnepati Sindhu Prasad Portfolio",
   },
   twitter: {
